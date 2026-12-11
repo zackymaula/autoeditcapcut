@@ -1,0 +1,4 @@
+pycapcut>=0.0.4
+edge-tts>=7.0.0
+customtkinter>=5.2.0
+pytest>=8.0.0
